@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>69 RECORDS - About Us</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            text-align: center;
+        }
+        header {
+            padding: 50px 20px;
+            background: rgba(0, 0, 0, 0.5);
+        }
+        h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .info {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .info h2 {
+            margin-top: 0;
+        }
+        footer {
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.5);
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>69 RECORDS</h1>
+        <p>Your Gateway to Musical Excellence</p>
+    </header>
+    <div class="container">
+        <div class="info">
+            <h2>About Us</h2>
+            <p>Welcome to 69 RECORDS, where creativity meets rhythm. We are a dynamic record label dedicated to discovering and nurturing emerging talent in the music industry. Our mission is to produce high-quality tracks that resonate with audiences worldwide, blending genres and pushing boundaries.</p>
+            <p>Founded with a passion for sound, 69 RECORDS stands out for its innovative approach to music production, artist development, and community engagement. Whether you're an artist looking to collaborate or a fan seeking fresh beats, we're here to deliver unforgettable experiences.</p>
+        </div>
+        <div class="info">
+            <h2>Contact Information</h2>
+            <p><strong>Mobile No:</strong> 6000056872</p>
+            <p><strong>Email Id:</strong> info@69records.in</p>
+            <p><strong>Address:</strong> BAGRIBARI, KOKRAJHAR, BTR (Assam) 783349</p>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2023 69 RECORDS. All rights reserved.</p>
+    </footer>
+</body>
+</html>
